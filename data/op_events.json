@@ -18,6 +18,15 @@
       "url": "https://en.onepiece-cardgame.com/events/02_553.html",
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/11/05/mGZNL1tgO9Y1Cuf4/thumbnail_en.webp"
     },
+    "https://en.onepiece-cardgame.com/events/02_560.html": {
+      "title": "Manga Barcelona 32 [2026]",
+      "period": "December 5 - 8, 2026",
+      "category": "Convention Event · Demo",
+      "regulation": "",
+      "description": "Join us at Manga Barcelona 32 [2026] for ONE PIECE Card Game trial sessions, giveaways, and more!",
+      "url": "https://en.onepiece-cardgame.com/events/02_560.html",
+      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/11/13/QbwEXxo6jWvHg9f2/Manga_Barcelona_32_2026_thumbnail.webp"
+    },
     "https://en.onepiece-cardgame.com/events/02_573.html": {
       "title": "ONE PIECE CARD GAME NIKE Collaboration Tournament",
       "period": "February 1 – April 30, 2027",
@@ -199,6 +208,6 @@
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/11/05/hfsP3ra6lJ3sTlpm/thumbnail_en.webp"
     }
   },
-  "revision": 6,
-  "checked_at": "2026-11-29T22:54:36.493118+00:00"
+  "revision": 7,
+  "checked_at": "2026-11-30T04:16:20.601711+00:00"
 }
