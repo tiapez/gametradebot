@@ -108,17 +108,18 @@
     ],
     "assets": [
       "https://apps.apple.com/us/app/bandai-tcg/id1599299476",
+      "https://lp.bandai-tcg-plus.com/en/",
       "https://play.google.com/store/apps/details?id=com.bandai.bandaitcgplus",
       "https://shop.weeztix.com/6f2ec623-82dd-41df-8ad3-dd8f378be5f8/tickets?shop_code=dfquqnjz",
       "https://weeztix.shop/r6k49zsq",
-      "https://www.bandaicardgames-fest.com/26-27/bccard/en/news/2026/07/31/MZ4VEVcvpxJ7Unf5/bnr_tcgplus.webp",
       "https://www.bandaicardgames-fest.com/26-27/bccard/en/news/2026/07/31/WVGy0VF2KYErfGRw/ico_appstore.webp",
       "https://www.bandaicardgames-fest.com/26-27/bccard/en/news/2026/07/31/zih8rRu5FgJhNST8/ico_googleplay.webp",
+      "https://www.bandaicardgames-fest.com/26-27/bccard/en/news/2026/12/04/XXlPh8yXOAnChmLI/bnr_tcgplus_en.webp",
       "https://www.bandaicardgames-fest.com/26-27/en/london/"
     ]
   },
-  "revision": 2,
-  "checked_at": "2026-12-04T02:00:24.278554+00:00",
+  "revision": 3,
+  "checked_at": "2026-12-04T13:42:38.949383+00:00",
   "events": [
     {
       "label": "Finals, Last Chance Qualifier e ingresso generale",
