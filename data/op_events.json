@@ -126,15 +126,6 @@
       "url": "https://en.onepiece-cardgame.com/events/flameflame_Coliseum.html",
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/06/16/Xb9LLG6tbuyCeo63/thumbnail_Flame-FlameFruitColiseum.webp"
     },
-    "https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html": {
-      "title": "Heroines Battle Vol.2",
-      "period": "November 6 – December 6, 2026",
-      "category": "Tournament",
-      "regulation": "Standard",
-      "description": "Let's battle using Heroines Leader cards only!",
-      "url": "https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/10/09/PtHAVjorvHelXWHu/thumbnail.webp"
-    },
     "https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html": {
       "title": "Pirates Party 2026 Vol. 4",
       "period": "November 1 – December 31, 2026",
@@ -209,5 +200,5 @@
     }
   },
   "revision": 8,
-  "checked_at": "2026-12-06T10:26:58.307961+00:00"
+  "checked_at": "2026-12-06T18:53:23.803769+00:00"
 }
