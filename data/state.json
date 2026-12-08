@@ -78,7 +78,8 @@
       "release_day": "04",
       "title": "One Piece Card Game Illustration Box [IB-12] (tcg+ only)",
       "url": "https://www.gametrade.it/Product/149336/One_Piece_Card_Game_Illustration_Box_IB-12_(tcg_only)",
-      "preorder": true
+      "preorder": true,
+      "present": true
     },
     "149335": {
       "image_url": "https://www.lafumetteria.it/public/One_Piece/One_Piece/215x215/149335.jpg",
@@ -86,7 +87,8 @@
       "release_day": "04",
       "title": "One Piece Card Game Illustration Box [IB-11] (tcg+ only)",
       "url": "https://www.gametrade.it/Product/149335/One_Piece_Card_Game_Illustration_Box_IB-11_(tcg_only)",
-      "preorder": true
+      "preorder": true,
+      "present": true
     }
   },
   "Naruto": {}
