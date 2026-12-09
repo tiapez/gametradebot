@@ -91,5 +91,46 @@
       "present": true
     }
   },
-  "Naruto": {}
+  "Naruto": {
+    "149359": {
+      "image_url": "https://www.lafumetteria.it/public/Naruto/Naruto/215x215/149359.jpg",
+      "release_month": "August 2027",
+      "release_day": "20",
+      "title": "Display 8x Naruto Card Game Double Pack Set Vol. 1 [DP-01] ENG (TCG+ only)",
+      "url": "https://www.gametrade.it/Product/149359/Display_8x_Naruto_Card_Game_Double_Pack_Set_Vol_1_DP-01_ENG_(TCG_only)",
+      "preorder": true
+    },
+    "149358": {
+      "image_url": "https://www.lafumetteria.it/public/Naruto/Naruto/215x215/149358.jpg",
+      "release_month": "June 2027",
+      "release_day": "25",
+      "title": "Display 6x Naruto Card Game Beginners Deck Gaara [ST-03] ENG (Max 3x Store)",
+      "url": "https://www.gametrade.it/Product/149358/Display_6x_Naruto_Card_Game_Beginners_Deck_Gaara_ST-03_ENG_(Max_3x_Store)",
+      "preorder": true
+    },
+    "149357": {
+      "image_url": "https://www.lafumetteria.it/public/Naruto/Naruto/215x215/149357.jpg",
+      "release_month": "June 2027",
+      "release_day": "25",
+      "title": "Display 6x Naruto Card Game Beginners Deck Sasuke Uchiha [ST-02] ENG (Max 3x Store)",
+      "url": "https://www.gametrade.it/Product/149357/Display_6x_Naruto_Card_Game_Beginners_Deck_Sasuke_Uchiha_ST-02_ENG_(Max_3x_Store)",
+      "preorder": true
+    },
+    "149356": {
+      "image_url": "https://www.lafumetteria.it/public/Naruto/Naruto/215x215/149356.jpg",
+      "release_month": "June 2027",
+      "release_day": "25",
+      "title": "Display 6x Naruto Card Game Beginners Deck Naruto Uzumaki [ST-01] ENG (Max 3x Store)",
+      "url": "https://www.gametrade.it/Product/149356/Display_6x_Naruto_Card_Game_Beginners_Deck_Naruto_Uzumaki_ST-01_ENG_(Max_3x_Store)",
+      "preorder": true
+    },
+    "149355": {
+      "image_url": "https://www.lafumetteria.it/public/Naruto/Naruto/215x215/149355.jpg",
+      "release_month": "June 2027",
+      "release_day": "25",
+      "title": "Box Naruto Card Game ENTER：Naruto Uzumaki [NT-01] ENG (TCG+ Only)",
+      "url": "https://www.gametrade.it/Product/149355/Box_Naruto_Card_Game_ENTERNaruto_Uzumaki_NT-01_ENG_(TCG_Only)",
+      "preorder": true
+    }
+  }
 }
