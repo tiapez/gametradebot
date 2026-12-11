@@ -117,6 +117,15 @@
       "url": "https://en.onepiece-cardgame.com/events/flameflame_Coliseum.html",
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/06/16/Xb9LLG6tbuyCeo63/thumbnail_Flame-FlameFruitColiseum.webp"
     },
+    "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html": {
+      "title": "Pirates Party 2027 Vol. 1",
+      "period": "January 1 – February 28, 2027",
+      "category": "Regularly Held · Beginner",
+      "regulation": "Standard",
+      "description": "Set Sail for a More Casual Adventure!",
+      "url": "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html",
+      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/12/08/GT8xqQMRgx4LT2wj/thumbnail_en.webp"
+    },
     "https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html": {
       "title": "Pirates Party 2026 Vol. 4",
       "period": "November 1 – December 31, 2026",
@@ -190,6 +199,6 @@
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/11/05/hfsP3ra6lJ3sTlpm/thumbnail_en.webp"
     }
   },
-  "revision": 8,
-  "checked_at": "2026-12-11T04:26:32.786961+00:00"
+  "revision": 9,
+  "checked_at": "2026-12-11T21:29:08.743004+00:00"
 }
