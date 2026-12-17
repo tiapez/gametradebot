@@ -153,15 +153,6 @@
       "url": "https://en.onepiece-cardgame.com/events/regional-season2-side.html",
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/05/15/Gibl6Lazf4uxqWq3/thumbnail_en.webp"
     },
-    "https://en.onepiece-cardgame.com/events/store-tournament-op18.html": {
-      "title": "4th Anniversary Event (OP-18 Release Event)",
-      "period": "November 20 – December 17, 2026",
-      "category": "Regularly Held · Tournament",
-      "regulation": "Standard",
-      "description": "Celebrate ONE PIECE Card Game’s 4th Anniversary and the release of Booster Pack - THE DOMINANCE OF GOD- [OP-18] at a local game store!",
-      "url": "https://en.onepiece-cardgame.com/events/store-tournament-op18.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/10/20/J3XUH0VzVJBNQykM/thumbnail.webp"
-    },
     "https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html": {
       "title": "ST-37 & ST-38 Release Event",
       "period": "December 18, 2026 – January 10, 2027",
@@ -200,5 +191,5 @@
     }
   },
   "revision": 9,
-  "checked_at": "2026-12-17T08:29:59.357117+00:00"
+  "checked_at": "2026-12-17T15:24:27.886742+00:00"
 }

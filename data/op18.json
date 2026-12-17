@@ -3,6 +3,7 @@
     "lines": [
       "4th Anniversary Event (OP-18 Release Event)",
       "SHOP EVENTS",
+      "Event has ended.",
       "Celebrate ONE PIECE Card Game’s 4th Anniversary and the release of Booster Pack - THE DOMINANCE OF GOD- [OP-18] at a local game store!",
       "Details",
       "Period",
@@ -74,8 +75,8 @@
       "https://www.bandai-tcg-plus.com/storelist"
     ]
   },
-  "revision": 0,
-  "checked_at": "2026-12-17T08:29:59.357530+00:00",
+  "revision": 1,
+  "checked_at": "2026-12-17T15:24:27.887227+00:00",
   "registration": {
     "at": "2026-11-06T00:00:00+01:00",
     "label": "Apertura iscrizioni giocatori OP-18",
