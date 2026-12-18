@@ -64,11 +64,17 @@
       "Europe Finals",
       "Last Chance Qualifier",
       "General Entry *We may open up extra seats in the future.",
+      "27th December, 9:00am GMT (New)",
+      "Additional tickets will be available due to cancellations!",
+      "Last Chance Qualifier",
+      "General Entry",
+      "Dragon Ball Super Card Game Masters Waitlist",
+      "Pre-Sold Additional Side Event (Wave 1)",
       "10th January, 9:00am GMT",
       "On Site Retail Tickets",
       "Day prior the tournament",
       "Demo Tickets",
-      "Pre-Sold Side Events",
+      "Pre-Sold Side Events (Wave 2)",
       "Sold on 14th January 7:00pm GMT =15th (Friday) Demos",
       "Sold on 15th January 7:00pm GMT =16th (Saturday) Side Events/Demos",
       "Sold on 16th January 7:00pm GMT =17th (Sunday) Side Event/Demos",
@@ -77,6 +83,7 @@
       "Finals Ticket",
       "Other Tournament Ticket",
       "General Entry Ticket",
+      "Waitlist (Opens Dec 27th)",
       "*Please make sure to apply with the \"BANDAI TCG+\" account of the person who will participate in the event. Same-day visitors will not be able to participate in the event.",
       "*Purchase of a side event ticket does not grant you access to the venue if you did not reserve a [Competitor Pass] or [General Entry Pass] .",
       "*We may ask for your ID at the reception desk on the day of the event. If the information on your ID is different from the information on your \"BANDAI TCG+\" account, you will not be allowed to participate in the tournament. In such cases, all rights to participate in the tournament and to purchase prizes and goods will be forfeited. Please understand this beforehand.",
@@ -118,13 +125,18 @@
       "https://www.bandaicardgames-fest.com/26-27/en/london/"
     ]
   },
-  "revision": 3,
-  "checked_at": "2026-12-18T15:47:43.330589+00:00",
+  "revision": 4,
+  "checked_at": "2026-12-18T20:33:15.295986+00:00",
   "events": [
     {
       "label": "Finals, Last Chance Qualifier e ingresso generale",
       "at": "2026-10-25T09:00:00+00:00",
       "id": "e5269f38451071e1e3edd887"
+    },
+    {
+      "label": "(New)",
+      "at": "2026-12-27T09:00:00+00:00",
+      "id": "0953486004a7ae031cb4f0b1"
     },
     {
       "label": "Biglietti On Site Retail",
