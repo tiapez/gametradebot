@@ -162,6 +162,15 @@
       "url": "https://en.onepiece-cardgame.com/events/regional-season2-side.html",
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/05/15/Gibl6Lazf4uxqWq3/thumbnail_en.webp"
     },
+    "https://en.onepiece-cardgame.com/events/store-tournament-eb06.html": {
+      "title": "EB-06 Release Event",
+      "period": "January 29 – February 4, 2027",
+      "category": "Regularly Held · Tournament",
+      "regulation": "Standard",
+      "description": "Celebrate ONE PIECE Card Game’s the release of EXTRA BOOSTER -EAST BLUE- [EB-06] at a local game store!",
+      "url": "https://en.onepiece-cardgame.com/events/store-tournament-eb06.html",
+      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/12/11/1pHUTTilvWNzTVsm/thumbnail_en.webp"
+    },
     "https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html": {
       "title": "ST-37 & ST-38 Release Event",
       "period": "December 18, 2026 – January 10, 2027",
@@ -199,6 +208,6 @@
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/11/05/hfsP3ra6lJ3sTlpm/thumbnail_en.webp"
     }
   },
-  "revision": 11,
-  "checked_at": "2026-12-18T02:45:53.618358+00:00"
+  "revision": 12,
+  "checked_at": "2026-12-18T08:53:38.114139+00:00"
 }
