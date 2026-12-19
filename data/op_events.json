@@ -9,15 +9,6 @@
       "url": "https://en.onepiece-cardgame.com/events/02_452.html",
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/09/01/8kE4n1TftLvB8Bg7/thumbnail_en.webp"
     },
-    "https://en.onepiece-cardgame.com/events/02_553.html": {
-      "title": "Store Treasure Cup 2026 December",
-      "period": "December 4 – 20, 2026",
-      "category": "Tournament",
-      "regulation": "Standard",
-      "description": "Store Treasure Cups bring the excitement and prizes of Treasure Cups to selected local game stores.",
-      "url": "https://en.onepiece-cardgame.com/events/02_553.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/11/05/mGZNL1tgO9Y1Cuf4/thumbnail_en.webp"
-    },
     "https://en.onepiece-cardgame.com/events/02_573.html": {
       "title": "ONE PIECE CARD GAME NIKE Collaboration Tournament",
       "period": "February 1 – April 30, 2027",
@@ -209,5 +200,5 @@
     }
   },
   "revision": 12,
-  "checked_at": "2026-12-19T11:01:54.275083+00:00"
+  "checked_at": "2026-12-19T15:55:30.960106+00:00"
 }
