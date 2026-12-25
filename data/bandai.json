@@ -80,10 +80,11 @@
       "Sold on 16th January 7:00pm GMT =17th (Sunday) Side Event/Demos",
       "On Site",
       "On-demand side events",
-      "Finals Ticket",
-      "Other Tournament Ticket",
-      "General Entry Ticket",
-      "Waitlist (Opens Dec 27th)",
+      "Finals",
+      "LCQ",
+      "General Entry",
+      "Side Events",
+      "Dragon Ball Super Card Game Masters Finals Waitlist",
       "*Please make sure to apply with the \"BANDAI TCG+\" account of the person who will participate in the event. Same-day visitors will not be able to participate in the event.",
       "*Purchase of a side event ticket does not grant you access to the venue if you did not reserve a [Competitor Pass] or [General Entry Pass] .",
       "*We may ask for your ID at the reception desk on the day of the event. If the information on your ID is different from the information on your \"BANDAI TCG+\" account, you will not be allowed to participate in the tournament. In such cases, all rights to participate in the tournament and to purchase prizes and goods will be forfeited. Please understand this beforehand.",
@@ -119,14 +120,16 @@
       "https://play.google.com/store/apps/details?id=com.bandai.bandaitcgplus",
       "https://shop.weeztix.com/6f2ec623-82dd-41df-8ad3-dd8f378be5f8/tickets?shop_code=dfquqnjz",
       "https://weeztix.shop/r6k49zsq",
+      "https://wkf.ms/4AHH6Ct",
       "https://www.bandaicardgames-fest.com/26-27/bccard/en/news/2026/07/31/WVGy0VF2KYErfGRw/ico_appstore.webp",
       "https://www.bandaicardgames-fest.com/26-27/bccard/en/news/2026/07/31/zih8rRu5FgJhNST8/ico_googleplay.webp",
       "https://www.bandaicardgames-fest.com/26-27/bccard/en/news/2026/12/04/XXlPh8yXOAnChmLI/bnr_tcgplus_en.webp",
-      "https://www.bandaicardgames-fest.com/26-27/en/london/"
+      "https://www.bandaicardgames-fest.com/26-27/en/london/",
+      "https://www.bandaicardgames-fest.com/26-27/en/london/news/london_sideevent.html"
     ]
   },
-  "revision": 4,
-  "checked_at": "2026-12-25T01:54:03.037899+00:00",
+  "revision": 5,
+  "checked_at": "2026-12-25T09:04:06.375358+00:00",
   "events": [
     {
       "label": "Finals, Last Chance Qualifier e ingresso generale",
