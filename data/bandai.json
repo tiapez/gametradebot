@@ -129,7 +129,7 @@
     ]
   },
   "revision": 5,
-  "checked_at": "2026-12-26T08:42:27.254643+00:00",
+  "checked_at": "2026-12-26T15:18:59.935673+00:00",
   "events": [
     {
       "label": "Finals, Last Chance Qualifier e ingresso generale",
@@ -163,5 +163,7 @@
     }
   ],
   "schedule_error": false,
-  "reminders": []
+  "reminders": [
+    "0953486004a7ae031cb4f0b1"
+  ]
 }
