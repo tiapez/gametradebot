@@ -1,14 +1,5 @@
 {
   "events": {
-    "https://en.onepiece-cardgame.com/events/02_452.html": {
-      "title": "Store Tournament 2026 Vol. 4",
-      "period": "October 1 – December 31, 2026",
-      "category": "Tournament",
-      "regulation": "Standard",
-      "description": "Official Store Tournaments Continue!",
-      "url": "https://en.onepiece-cardgame.com/events/02_452.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/09/01/8kE4n1TftLvB8Bg7/thumbnail_en.webp"
-    },
     "https://en.onepiece-cardgame.com/events/02_573.html": {
       "title": "ONE PIECE CARD GAME NIKE Collaboration Tournament",
       "period": "February 1 – April 30, 2027",
@@ -90,15 +81,6 @@
       "url": "https://en.onepiece-cardgame.com/events/bcgfest26-27.html",
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/07/28/U0GyftVhzr8FaAcW/thumbnail_en.webp"
     },
-    "https://en.onepiece-cardgame.com/events/extra-grand-battle-l-2026.html": {
-      "title": "Large Scale Extra Grand Battle 2026",
-      "period": "October 2026 onwards",
-      "category": "OFFICIAL EVENTS · Tournament",
-      "regulation": "Extra",
-      "description": "In this format, all cards released to date are legal for play, except for a limited number of banned cards.",
-      "url": "https://en.onepiece-cardgame.com/events/extra-grand-battle-l-2026.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/06/18/mzij9cYTzxAcEeqz/thumbnail_ExtraGrandBattle.webp"
-    },
     "https://en.onepiece-cardgame.com/events/flameflame_Coliseum.html": {
       "title": "Flame-Flame Fruit Coliseum",
       "period": "September 2026 onwards",
@@ -126,33 +108,6 @@
       "url": "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html",
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/12/08/GT8xqQMRgx4LT2wj/thumbnail_en.webp"
     },
-    "https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html": {
-      "title": "Pirates Party 2026 Vol. 4",
-      "period": "November 1 – December 31, 2026",
-      "category": "Regularly Held · Beginner",
-      "regulation": "Standard",
-      "description": "Set Sail for a More Casual Adventure!",
-      "url": "https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/10/07/w8HFkJPoTM6eXVeg/thumbnail_en.webp"
-    },
-    "https://en.onepiece-cardgame.com/events/regional-season2-26-27.html": {
-      "title": "Championship 26-27 Regionals Season 2",
-      "period": "August 2026 onwards",
-      "category": "Tournament",
-      "regulation": "Standard",
-      "description": "Championship Regionals are battle events to decide the No.1 player in the region.",
-      "url": "https://en.onepiece-cardgame.com/events/regional-season2-26-27.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/08/25/sWc3vqoZeg57L9Jr/thumbnail_en.webp"
-    },
-    "https://en.onepiece-cardgame.com/events/regional-season2-side.html": {
-      "title": "Championship 26-27 Regionals Season 2 Side Event Prize Wall",
-      "period": "August 2026 onwards",
-      "category": "Tournament",
-      "regulation": "Standard",
-      "description": "Earn points in these events and then exchange them for a prize of your choice!",
-      "url": "https://en.onepiece-cardgame.com/events/regional-season2-side.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/05/15/Gibl6Lazf4uxqWq3/thumbnail_en.webp"
-    },
     "https://en.onepiece-cardgame.com/events/store-tournament-eb06.html": {
       "title": "EB-06 Release Event",
       "period": "January 29 – February 4, 2027",
@@ -170,35 +125,8 @@
       "description": "Join in to commemorate the release of the latest two Starter Decks!",
       "url": "https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html",
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/11/06/sZP2wQquFjVcZANl/thumbnail_en.webp"
-    },
-    "https://en.onepiece-cardgame.com/events/storecs_october.html": {
-      "title": "CS26-27 Store Championship October (Season 2)",
-      "period": "August 2026 onwards",
-      "category": "Tournament",
-      "regulation": "Standard",
-      "description": "Championship Regionals are battle events to decide the No.1 player in the region.",
-      "url": "https://en.onepiece-cardgame.com/events/storecs_october.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/07/15/TxRvt8WgoW2vho0N/thumbnail_en.webp"
-    },
-    "https://en.onepiece-cardgame.com/events/treasure-cup-august-2026.html": {
-      "title": "Treasure Cup August 2026",
-      "period": "August 2026 onwards",
-      "category": "Tournament",
-      "regulation": "Standard",
-      "description": "The ONE PIECE CARD GAME Treasure Cup is a year-round tournament!",
-      "url": "https://en.onepiece-cardgame.com/events/treasure-cup-august-2026.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/07/08/8FYWeeqv690sLt2H/thumbnail_en.webp"
-    },
-    "https://en.onepiece-cardgame.com/events/treasure-cup-dec-2026.html": {
-      "title": "Treasure Cup December 2026",
-      "period": "December 2026 onwards",
-      "category": "Tournament",
-      "regulation": "Standard",
-      "description": "The ONE PIECE CARD GAME Treasure Cup is a year-round tournament!",
-      "url": "https://en.onepiece-cardgame.com/events/treasure-cup-dec-2026.html",
-      "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/news/2026/11/05/hfsP3ra6lJ3sTlpm/thumbnail_en.webp"
     }
   },
   "revision": 13,
-  "checked_at": "2026-12-31T00:08:29.658966+00:00"
+  "checked_at": "2026-12-31T06:29:34.811370+00:00"
 }
